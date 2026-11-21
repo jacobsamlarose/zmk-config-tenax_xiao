@@ -322,7 +322,7 @@
             bindings = <&to 0>;
             key-positions = <2 11 12 13>;
             layers = <5>;
-            timeout-ms = <150>;
+            timeout-ms = <50>;
         };
 
         cmb_eject {
@@ -370,14 +370,14 @@
         cmb_scrlldn {
             bindings = <&msc SCRL_DOWN>;
             key-positions = <6 16>;
-            timeout-ms = <150>;
+            timeout-ms = <50>;
             layers = <5>;
         };
 
         cmb_scrlup {
             bindings = <&msc SCRL_UP>;
             key-positions = <16 26>;
-            timeout-ms = <150>;
+            timeout-ms = <50>;
             layers = <5>;
         };
 
