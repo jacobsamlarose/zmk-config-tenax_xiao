@@ -384,7 +384,7 @@
 
         cmb_shtab_alt {
             bindings = <&kp LS(TAB)>;
-            key-positions = <12 1 2>;
+            key-positions = <1 11>;
             layers = <0>;
             timeout-ms = <100>;
         };
