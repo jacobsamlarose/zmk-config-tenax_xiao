@@ -61,56 +61,56 @@
         compatible = "zmk,combos";
 
         combo_lpar {
-            timeout-ms = <100>;
+            timeout-ms = <50>;
             key-positions = <4 3>;
             bindings = <&kp LPAR>;
             layers = <0>;
         };
 
         combo_rpar {
-            timeout-ms = <100>;
+            timeout-ms = <50>;
             key-positions = <6 5>;
             bindings = <&kp RPAR>;
             layers = <0>;
         };
 
         combo_lbkt {
-            timeout-ms = <100>;
+            timeout-ms = <50>;
             key-positions = <13 14>;
             bindings = <&kp LBKT>;
             layers = <0>;
         };
 
         combo_rbkt {
-            timeout-ms = <100>;
+            timeout-ms = <50>;
             key-positions = <15 16>;
             bindings = <&kp RBKT>;
             layers = <0>;
         };
 
         combo_lbrc {
-            timeout-ms = <100>;
+            timeout-ms = <50>;
             key-positions = <23 24>;
             bindings = <&kp LBRC>;
             layers = <0>;
         };
 
         combo_rbrc {
-            timeout-ms = <100>;
+            timeout-ms = <50>;
             key-positions = <25 26>;
             bindings = <&kp RBRC>;
             layers = <0>;
         };
 
         combo_dash {
-            timeout-ms = <100>;
+            timeout-ms = <50>;
             key-positions = <3 13>;
             layers = <0>;
             bindings = <&kp MINUS>;
         };
 
         combo_undersc {
-            timeout-ms = <100>;
+            timeout-ms = <50>;
             key-positions = <13 23>;
             layers = <0>;
             bindings = <&kp LS(MINUS)>;
@@ -139,7 +139,7 @@
         drafts_bullet {
             bindings = <&kp LC(B)>;
             key-positions = <12 22>;
-            timeout-ms = <200>;
+            timeout-ms = <50>;
             layers = <0>;
         };
 
@@ -153,27 +153,27 @@
             bindings = <&kp LG(Z)>;
             key-positions = <13 3 12>;
             layers = <0>;
-            timeout-ms = <200>;
+            timeout-ms = <80>;
         };
 
         cmb_colon {
             bindings = <&kp COLON>;
             key-positions = <16 26>;
-            timeout-ms = <200>;
+            timeout-ms = <50>;
             layers = <0>;
         };
 
         cmb_que {
             bindings = <&mod_qmarkcolon>;
             key-positions = <27 17>;
-            timeout-ms = <200>;
+            timeout-ms = <50>;
             layers = <0>;
         };
 
         cmb_bsp_del {
             bindings = <&bspc_del>;
             key-positions = <7 17>;
-            timeout-ms = <150>;
+            timeout-ms = <50>;
             layers = <0>;
         };
 
@@ -181,34 +181,34 @@
             bindings = <&kp DQT>;
             key-positions = <19 29>;
             layers = <0>;
-            timeout-ms = <200>;
+            timeout-ms = <50>;
         };
 
         cmb_a {
             bindings = <&kp LS(A)>;
             key-positions = <10 20>;
             layers = <0>;
-            timeout-ms = <125>;
+            timeout-ms = <50>;
         };
 
         cmb_pp {
             bindings = <&kp C_PLAY_PAUSE>;
             key-positions = <17 7>;
-            timeout-ms = <200>;
+            timeout-ms = <50>;
             layers = <2>;
         };
 
         cmb_slash {
             bindings = <&mod_slash>;
             key-positions = <18 28>;
-            timeout-ms = <150>;
+            timeout-ms = <50>;
             layers = <0>;
         };
 
         cmb_altdash {
             bindings = <&kp LA(MINUS)>;
             key-positions = <14 24>;
-            timeout-ms = <150>;
+            timeout-ms = <50>;
             layers = <2 1>;
         };
 
@@ -235,7 +235,7 @@
         cmb_redo {
             bindings = <&kp LS(RG(Z))>;
             key-positions = <12 22 13>;
-            timeout-ms = <120>;
+            timeout-ms = <80>;
             layers = <0>;
         };
 
@@ -249,13 +249,13 @@
             bindings = <&kp LC(LESS_THAN)>;
             key-positions = <6 7 17>;
             layers = <0>;
-            timeout-ms = <200>;
+            timeout-ms = <80>;
         };
 
         cmb_bspword {
             bindings = <&bsp_word>;
             key-positions = <16 6>;
-            timeout-ms = <200>;
+            timeout-ms = <50>;
             layers = <0 1>;
         };
 
@@ -269,7 +269,7 @@
             bindings = <&sk LS(LA(LCTRL))>;
             key-positions = <14 24 23>;
             layers = <0>;
-            timeout-ms = <130>;
+            timeout-ms = <80>;
         };
 
         cmb_l5 {
@@ -295,14 +295,14 @@
             bindings = <&sk LS(LA(LC(LCMD)))>;
             key-positions = <5 15 16>;
             layers = <0>;
-            timeout-ms = <130>;
+            timeout-ms = <80>;
         };
 
         cmb_meh_rh {
             bindings = <&sk LS(LA(LCTRL))>;
             key-positions = <15 25 26>;
             layers = <0>;
-            timeout-ms = <130>;
+            timeout-ms = <80>;
         };
 
         cmd_lt {
@@ -336,18 +336,18 @@
             bindings = <&caps_word>;
             key-positions = <33 34>;
             layers = <0>;
-            timeout-ms = <150>;
+            timeout-ms = <50>;
         };
 
         cmb_lhcapsword {
             bindings = <&caps_word>;
             key-positions = <32 31>;
-            timeout-ms = <150>;
+            timeout-ms = <50>;
             layers = <0>;
         };
 
         cmb_device_selector {
-            timeout-ms = <60>;
+            timeout-ms = <50>;
             key-positions = <17 18>;
             bindings = <&tog 6>;
             layers = <0 5 6>;
@@ -365,7 +365,7 @@
             bindings = <&kp LS(TAB)>;
             key-positions = <3 13>;
             layers = <6>;
-            timeout-ms = <150>;
+            timeout-ms = <50>;
         };
 
         cmb_scrlldn {
@@ -386,7 +386,31 @@
             bindings = <&kp LS(TAB)>;
             key-positions = <1 11>;
             layers = <0>;
-            timeout-ms = <100>;
+            timeout-ms = <50>;
+        };
+
+        cmb_cut {
+            bindings = <&kp LG(X)>;
+            key-positions = <21 22>;
+            layers = <0>;
+            timeout-ms = <50>;
+            require-prior-idle-ms = <150>;
+        };
+
+        cmb_copy {
+            bindings = <&kp LG(C)>;
+            key-positions = <22 23>;
+            layers = <0>;
+            timeout-ms = <50>;
+            require-prior-idle-ms = <150>;
+        };
+
+        cmb_paste {
+            bindings = <&kp LG(V)>;
+            key-positions = <21 23>;
+            layers = <0>;
+            timeout-ms = <50>;
+            require-prior-idle-ms = <150>;
         };
     };
 
