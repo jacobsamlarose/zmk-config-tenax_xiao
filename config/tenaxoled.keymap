@@ -43,6 +43,7 @@
 
 &mt {
     tapping-term-ms = <500>;
+    flavor = "balanced";
 
     // retro-tap;
 };
@@ -143,7 +144,7 @@
             layers = <0>;
         };
 
-        mo_L6 {
+        cmb_L4_left {
             bindings = <&sl 4>;
             key-positions = <22 21 24 20>;
             layers = <0>;
@@ -415,22 +416,6 @@
     };
 
     behaviors {
-        hold_shift: hold_shift {
-            compatible = "zmk,behavior-smart-toggle";
-            #binding-cells = <0>;
-            bindings = <&kp RSHIFT>, <&none>;
-
-            ignored-key-positions = <16 17 18 26 27 28>;
-        };
-
-        smart_moveline: smart_moveline {
-            compatible = "zmk,behavior-smart-toggle";
-            #binding-cells = <0>;
-            bindings = <&kp RG(RALT)>, <&none>;
-
-            ignored-key-positions = <7 17 27>;
-        };
-
         macro_slideover: macro_slideover {
             label = "ZM_macro_slideover";
             compatible = "zmk,behavior-macro";
@@ -522,19 +507,6 @@
                 <&kp GLOBE>;
         };
 
-        next_slideover: next_slideover {
-            compatible = "zmk,behavior-macro";
-            label = "NEXT_SLIDEOVER";
-            #binding-cells = <0>;
-            bindings =
-                <&macro_press>,
-                <&kp GLOBE &kp LCMD>,
-                <&macro_tap>,
-                <&kp BSLH>,
-                <&macro_release>,
-                <&kp GLOBE &kp LCMD>;
-        };
-
         macro_displaylocn: macro_displaylocn {
             compatible = "zmk,behavior-macro";
             label = "MACRO_DISPLAYLOCN";
@@ -578,20 +550,6 @@
                 <&kp GLOBE &kp LCTRL>;
         };
 
-        mcr_spotlight: mcr_spotlight {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings =
-                <&macro_press>,
-                <&kp LCMD>,
-                <&macro_tap>,
-                <&kp SPACE>,
-                <&macro_release>,
-                <&kp LCMD>;
-
-            label = "MCR_SPOTLIGHT";
-        };
-
         cmd_layer: cmd_layer {
             compatible = "zmk,behavior-macro-one-param";
             #binding-cells = <1>;
@@ -624,7 +582,8 @@
             label = "HOMEROW_MODS";
             #binding-cells = <2>;
             tapping-term-ms = <275>;
-            quick-tap-ms = <0>;
+            quick-tap-ms = <125>;
+            require-prior-idle-ms = <125>;
             flavor = "tap-preferred";
             bindings = <&kp>, <&kp>;
         };
@@ -728,7 +687,7 @@
             #binding-cells = <2>;
             tapping-term-ms = <120>;
             flavor = "tap-preferred";
-            hold-trigger-key-positions = <30 31 32 5 15 25 5 6 7 8 9 15 16 17 18 19 25 26 27 28 29>;
+            hold-trigger-key-positions = <30 31 32 5 6 7 8 9 15 16 17 18 19 25 26 27 28 29>;
         };
 
         ArrowSelect: ArrowSelect {
@@ -759,24 +718,6 @@
             label = "SWAPPER";
         };
 
-        td_shlock_movlock: td_shlock_movlock {
-            compatible = "zmk,behavior-tap-dance";
-            label = "TD_SHLOCK_MOVLOCK";
-            #binding-cells = <0>;
-            bindings = <&hold_shift>, <&smart_moveline>;
-
-            tapping-term-ms = <250>;
-        };
-
-        td_skmocp: td_skmocp {
-            compatible = "zmk,behavior-tap-dance";
-            label = "TD_SKMOCP";
-            #binding-cells = <0>;
-            bindings = <&sk RIGHT_SHIFT>, <&caps_word>;
-
-            tapping-term-ms = <250>;
-        };
-
         ht_skkp: ht_skkp {
             compatible = "zmk,behavior-hold-tap";
             label = "HT_SKKP";
@@ -785,6 +726,7 @@
             #binding-cells = <2>;
             tapping-term-ms = <250>;
             flavor = "tap-preferred";
+            require-prior-idle-ms = <150>;
         };
 
         z_sft: z_sft {
