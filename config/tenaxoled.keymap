@@ -421,6 +421,22 @@
             timeout-ms = <40>;
             layers = <0>;
         };
+
+        cmb_shift_rh {
+            bindings = <&kp RIGHT_SHIFT>;
+            key-positions = <16 18>;
+            require-prior-idle-ms = <100>;
+            timeout-ms = <40>;
+            layers = <0>;
+        };
+
+        cmb_capslock {
+            bindings = <&kp CAPSLOCK>;
+            key-positions = <34 29>;
+            require-prior-idle-ms = <250>;
+            timeout-ms = <40>;
+            layers = <0>;
+        };
     };
 
     behaviors {
